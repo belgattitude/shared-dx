@@ -8610,13 +8610,13 @@ __metadata:
   linkType: hard
 
 "eslint-plugin-playwright@npm:^2.10.5":
-  version: 2.10.5
-  resolution: "eslint-plugin-playwright@npm:2.10.5"
+  version: 2.12.3
+  resolution: "eslint-plugin-playwright@npm:2.12.3"
   dependencies:
     globals: "npm:^17.3.0"
   peerDependencies:
     eslint: ">=8.40.0"
-  checksum: 10c0/23b18631364f44cd2e176e47791b28b58421217b6634da6684de108c7ef417101f02d7d55141e57a9d15fb83fe23ab5b29133385013919a561da3757461a692c
+  checksum: 10c0/d824540d1d6a41713712ea93dd8651685b2541b640d59970f43516d2d2ff699c71c897f604994c3118effc1f265a20b8f0f3f90176d68b6c1178b5e1a489d438
   languageName: node
   linkType: hard
 
